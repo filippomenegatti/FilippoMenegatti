@@ -26,4 +26,3 @@ ___
 ## 💌 Find me on:
 
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/filippomenegatti/)](https://www.linkedin.com/in/filippomenegatti/)
-[![Twitter Badge](https://img.shields.io/badge/-Twitter-1ca0f1?style=for-the-badge&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/fmenegatti)](https://twitter.com/fmenegatti)
