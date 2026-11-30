@@ -1,3 +1,5 @@
+## Filippo Menegatti
+
 **Senior Product Data Analyst** focused on analytics, automation, and better customer experiences.
 
 I work across business and product teams to turn complex data into actionable insights, build useful dashboards, and make recurring processes more reliable.
