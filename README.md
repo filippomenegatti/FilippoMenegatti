@@ -1,28 +1,35 @@
- <h1 style="font-size:50px;text-align:center;"> Hi all, I'm Filippo! 🤝 </h1>
+# Turning data into decisions
 
-## 🕵️ Something about me:
-- 🏠 Based in Milan and Ferrara, Italy
-- 🖥️ Analyst at Prima Assicurazioni SpA
-- 📖 Former Data Science student at UniMi with Bachelor's Degree in Economics
+**Senior Product Data Analyst** focused on analytics, automation, and better customer experiences.
 
-___
+I work across business and product teams to turn complex data into actionable insights, build useful dashboards, and make recurring processes more reliable.
 
-## 🧰 Languages and Tools:
-<p align="left">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="Python" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/r/r.png" alt="R" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" alt="SQL" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" alt="VS Code" height="40" style="vertical-align:top; margin:4px">
-<img src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/windows/windows.png" alt="Windows" height="40" style="vertical-align:top; margin:4px">
-</p>
+## What I work on
 
+- **Product & customer analytics** — exploring customer interactions, tracking performance, and identifying opportunities to improve products and services.
+- **Dashboards & storytelling** — making KPIs accessible and actionable with clear visualizations.
+- **Forecasting & planning** — using data to support capacity planning and business decisions.
+- **Automation** — replacing manual workflows with repeatable data processes.
 
-<!--
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=filippomenegatti&show_icons=true&theme=tokyonight" alt="filippomenegatti" />
--->
+## Tools & technologies
 
-___
+![SQL](https://img.shields.io/badge/SQL-37474F?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
+![Google Analytics 4](https://img.shields.io/badge/Google%20Analytics%204-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
+![SAS](https://img.shields.io/badge/SAS-005A9C?style=flat-square)
 
-## 💌 Find me on:
+## Selected experience
 
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/filippomenegatti/)](https://www.linkedin.com/in/filippomenegatti/)
+- Analyzed customer data to inform an automated phone service and improve customer support.
+- Built a capacity-planning model to support staffing and budgeting decisions.
+- Used product analysis to identify sales opportunities and improve customer interactions.
+- Automated incentive allocation workflows using data tools and visualization.
+- Contributed to a top-three hackathon project focused on automatic document data checks.
+
+## Background
+
+Bachelor's degree in Economics, with additional studies in Data Science and Economics. My approach combines analytical thinking with an understanding of business needs.
