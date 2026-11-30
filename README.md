@@ -20,8 +20,8 @@ I work across business and product teams to turn complex data into actionable in
 
 ## Selected experience
 
-- Analyzed customer data to inform an automated phone service and improve customer support.
-- Built a capacity-planning model to support staffing and budgeting decisions.
+- Analyzed customer data for an automated phone service handling around **15% of contacts**, equivalent to approximately **20 FTE** and **€500K+ in annual savings**.
+- Built a capacity-planning model that generated approximately **€400K in savings in its first year** by improving staffing and budgeting decisions.
 - Used product analysis to identify sales opportunities and improve customer interactions.
 - Automated incentive allocation workflows using data tools and visualization.
 - Contributed to a top-three hackathon project focused on automatic document data checks.
