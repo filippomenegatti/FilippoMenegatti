@@ -1,5 +1,3 @@
-# Turning data into decisions
-
 **Senior Product Data Analyst** focused on analytics, automation, and better customer experiences.
 
 I work across business and product teams to turn complex data into actionable insights, build useful dashboards, and make recurring processes more reliable.
@@ -19,8 +17,6 @@ I work across business and product teams to turn complex data into actionable in
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square)
-![Google Analytics 4](https://img.shields.io/badge/Google%20Analytics%204-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
-![SAS](https://img.shields.io/badge/SAS-005A9C?style=flat-square)
 
 ## Selected experience
 
